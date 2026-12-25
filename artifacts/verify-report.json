@@ -1,0 +1,154 @@
+{
+  "base": "http://localhost:5174",
+  "startedAt": "2026-12-25T18:54:35.599Z",
+  "checks": {
+    "promptA": {
+      "objects": 13,
+      "ops": 16,
+      "names": [
+        "cliff:cylinder",
+        "tower:cylinder",
+        "lamp_room:cylinder",
+        "gallery:cylinder",
+        "roof:cone",
+        "hut:box",
+        "hut_roof:cone",
+        "rock_1:sphere",
+        "rock_2:sphere",
+        "rock_3:sphere",
+        "sea:plane",
+        "beam:cone",
+        "hut_window:box"
+      ],
+      "title": "untitled scene",
+      "environment": "storm",
+      "hasTower": true,
+      "hasLampRoom": true,
+      "hasBase": true,
+      "opSequence": [
+        "1:set_environment:ok",
+        "2:add_object:ok",
+        "3:add_object:ok",
+        "4:add_object:ok",
+        "5:add_object:ok",
+        "6:add_object:ok",
+        "7:add_object:ok",
+        "8:add_object:ok",
+        "9:add_object:ok",
+        "10:add_object:ok",
+        "11:add_object:ok",
+        "12:add_object:rejected",
+        "13:add_object:ok",
+        "14:add_object:ok",
+        "15:add_object:ok",
+        "16:finish:ok"
+      ],
+      "railCards": 16
+    },
+    "edit": {
+      "towerBefore": {
+        "id": "o_magfc",
+        "scale": [
+          2.4,
+          9,
+          2.4
+        ],
+        "position": [
+          0,
+          8.5,
+          0
+        ]
+      },
+      "towerAfter": {
+        "id": "o_magfc",
+        "scale": [
+          2.4,
+          12,
+          2.4
+        ],
+        "position": [
+          0,
+          8.5,
+          0
+        ]
+      },
+      "deltaY": 3,
+      "changedObjectIds": [
+        "tower"
+      ],
+      "changedCount": 1,
+      "cameraUnchanged": true,
+      "lightsUnchanged": true,
+      "newOps": [
+        "update_object:ok",
+        "finish:ok"
+      ]
+    },
+    "critique": {
+      "opsAdded": 7,
+      "objectDelta": 1,
+      "calls": [
+        "update_object:ok",
+        "update_object:ok",
+        "update_object:ok",
+        "update_object:ok",
+        "update_object:ok",
+        "add_object:ok",
+        "finish:ok"
+      ],
+      "narration": "Raised lantern assembly to the new tower top, warmed the tower stone to the palette, added surf ring at the cliff base."
+    },
+    "topDown": true,
+    "wireframe": true,
+    "export": {
+      "objects": 14,
+      "file": "artifacts/lighthouse.glb",
+      "bytes": 63428
+    },
+    "reimport": {
+      "liveObjects": 14,
+      "glbMeshes": 14,
+      "match": true
+    },
+    "share": {
+      "urlLength": 2081,
+      "prefix": "#s=N4Igt"
+    },
+    "shareRoundTrip": {
+      "shared": true,
+      "objects": 14,
+      "ops": 0,
+      "cameraEqual": true,
+      "fogEqual": true,
+      "lightsEqual": true,
+      "objectsEqual": true,
+      "apiRequestsAtSnapshot": [],
+      "zeroModelCalls": true
+    },
+    "remix": {
+      "sessionId": "s_68c18c43",
+      "shared": false,
+      "objects": 14
+    },
+    "rejection": {
+      "rejectedCount": 2,
+      "rejectedCards": 2,
+      "paths": [
+        "scale.0",
+        "scale.1"
+      ],
+      "messages": [
+        "scale must be <= 20",
+        "scale must be >= 0.05"
+      ],
+      "recovered": true
+    }
+  },
+  "events": {
+    "buildStart": 1798224878490,
+    "buildEnd": 1798224889462,
+    "buildWallClockMs": 10972
+  },
+  "errors": [],
+  "finishedAt": "2026-12-25T18:55:30.938Z"
+}
